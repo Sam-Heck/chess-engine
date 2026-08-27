@@ -11,7 +11,10 @@
     "moduleResolution": "bundler",
     "target": "esnext",
     "noEmit": true,
-    "types": [],
+    "types": ["vitest/globals"],
+    "paths": {
+      "@/*": ["./src/*"]
+    },
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
